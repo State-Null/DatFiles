@@ -8,6 +8,11 @@ Drop any pack folder into your XIPivot directory:
 
 ```text
 Windower4/addons/XIPivot/data/DATs/
+├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows (or use _Radiant)
+├── Regal_REMA_Glows_Radiant/    # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
+├── HD_WS/                       # 4x HD Weaponskills & Skillchains
+├── HD_VFX/                      # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
+├── HD_COMBAT/                   # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
 ├── Tronmenos/
 │   └── ROM3/3/82.DAT
 ├── GokuTrackSuit/
@@ -20,8 +25,12 @@ Windower4/addons/XIPivot/data/DATs/
         └── 372/58.DAT
 ```
 
-Enable in XIPivot via in-game Windower console:
+Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/settings.xml`, placing `Regal_REMA_Glows` ahead of `NextHD`/`ChromaGlamour`):
 ```text
+//pivot add Regal_REMA_Glows
+//pivot add HD_WS
+//pivot add HD_VFX
+//pivot add HD_COMBAT
 //pivot add Tronmenos
 //pivot add GokuTrackSuit
 //pivot add GalkaMechExperiment
@@ -30,6 +39,30 @@ Enable in XIPivot via in-game Windower console:
 ---
 
 ## Packs
+
+### Regal_REMA_Glows & Regal_REMA_Glows_Radiant (512×512 Relic, Mythic, Ergon, Empyrean & Prime Glows)
+
+* **Target**: All **665** glowing Relic (`147`, incl. `Aegis`), Mythic (`203`), Ergon (`21` — `Idris` & `Epeolatry`), Empyrean (`147`), and Stage 5 Prime (`147`, incl. `Duban`) DATs across all 7 races.
+* **Two Presets** *(install one at a time)*:
+  * **[`Regal_REMA_Glows`](Regal_REMA_Glows/)** — **Refined & Majestic**: Dignified translucent liquid-ether silk plumes + pinpoint 4/8-point diamond starlight motes.
+  * **[`Regal_REMA_Glows_Radiant`](Regal_REMA_Glows_Radiant/)** — **Luminous & Radiant**: Fuller weave, grander plume scale, and bolder starlight flares with photographic HDR shoulder rolloff.
+* **5 Canonical Jewel Palettes**: Sovereign Gold (**Relic**), Celestial Sapphire (**Mythic**), Sovereign Aquamarine (**Ergon**), Imperial Crimson (**Empyrean** — zero pink washout), and Sovereign Amethyst (**Prime Stage 5**), with unique per-tier 16-byte texture tags and 100% preserved `NextHD` / `ChromaGlamour` weapon model textures.
+
+| Refined & Majestic (`Regal_REMA_Glows`) | Luminous & Radiant (`Regal_REMA_Glows_Radiant`) |
+|:---:|:---:|
+| ![Regal REMA Glows Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_refined.png) | ![Regal REMA Glows Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_radiant.png) |
+
+---
+
+### HD Combat VFX Suite (`HD_WS` + `HD_VFX` + `HD_COMBAT`)
+
+Modular 3-pack **4× HD (up to 512×512) 0xA1 (3TXD) DXT3** visual overhaul across **7,417** combat VFX DATs with 100% faithful retail color palettes, 2×2 Nyquist de-dithering, tile-aware padding, distance-transform alpha bleed, and 4×4 Bayer-dithered DXT3 alpha:
+
+* **[`HD_WS`](HD_WS/)** (`1,106` DATs): All 15 Hand-to-Hand WSs, all 14 Prime/Relic WS slots, popular endgame WSs across every weapon type, and all 17 Level 1–4 Skillchain bursts (all 7 races).
+* **[`HD_VFX`](HD_VFX/)** (`2,878` DATs): All Magic Spells, Job Abilities, Avatar Summons & Blood Pacts, DNC/SCH/SAM/RUN/GEO abilities, and every remaining player WS not in `HD_WS` (all 7 races; cleanly skips custom COR roll overlays).
+* **[`HD_COMBAT`](HD_COMBAT/)** (`3,433` DATs): Core `ROM/0/0.DAT` melee hit sparks, criticals, guard/parry/reflect & casting rings (leaving cubemaps/torches/footprints untouched), race-specific status/job auras, recovered large-section spells/BPs, and all Monster & Boss TP move VFX across every expansion.
+
+---
 
 ### GokuTrackSuit (Track Shirt & Track Pants - Elvaan Male)
 
