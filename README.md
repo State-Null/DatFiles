@@ -8,8 +8,9 @@ Drop any pack folder into your XIPivot directory:
 
 ```text
 Windower4/addons/XIPivot/data/DATs/
-├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows (or use _Radiant)
+├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows
 ├── Regal_REMA_Glows_Radiant/    # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
+├── Regal_REMA_Glows_Blade/      # Weapon-Mounted 3D Solid Blade Aura + 1H Stance Transfer
 ├── HD_WS/                       # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                      # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
 ├── HD_COMBAT/                   # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
@@ -40,13 +41,20 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 
 ## Packs
 
-### Regal_REMA_Glows & Regal_REMA_Glows_Radiant (512×512 Relic, Mythic, Ergon, Empyrean & Prime Glows)
+### Regal_REMA_Glows, Regal_REMA_Glows_Radiant & Regal_REMA_Glows_Blade (512×512 Relic, Mythic, Ergon, Empyrean & Prime Glows)
 
 * **Target**: All **665** glowing Relic (`147`, incl. `Aegis`), Mythic (`203`), Ergon (`21` — `Idris` & `Epeolatry`), Empyrean (`147`), and Stage 5 Prime (`147`, incl. `Duban`) DATs across all 7 races.
-* **Two Presets** *(install one at a time)*:
+* **Three Companion Presets** *(install one at a time)*:
   * **[`Regal_REMA_Glows`](Regal_REMA_Glows/)** — **Refined & Majestic**: Dignified translucent liquid-ether silk plumes + pinpoint 4/8-point diamond starlight motes.
   * **[`Regal_REMA_Glows_Radiant`](Regal_REMA_Glows_Radiant/)** — **Luminous & Radiant**: Fuller weave, grander plume scale, and bolder starlight flares with fog-proof zero-alpha borders and photographic HDR shoulder rolloff.
+  * **[`Regal_REMA_Glows_Blade`](Regal_REMA_Glows_Blade/)** — **Weapon-Mounted 3D Solid Blade Aura**: Sculpted, edge-lit 3D liquid-fire shells conforming to every weapon class (blades, curved scythe crescents, axe/staff/polearm heads, shields, dual-fist H2H) with per-race scaling and **dynamic 1H stance transfer** (Regal Refined idle torso aura in town → ignites onto drawn blade in combat).
 * **5 Canonical Jewel Palettes**: Sovereign Gold (**Relic**), Celestial Sapphire (**Mythic**), Sovereign Aquamarine (**Ergon**), Imperial Crimson (**Empyrean** — zero pink washout), and Sovereign Amethyst (**Prime Stage 5**), with unique per-tier 16-byte texture tags and 100% preserved `NextHD` / `ChromaGlamour` weapon model textures.
+
+#### In-Game Showcase (`Regal_REMA_Glows_Blade` — Weapon-Mounted 3D Blade Aura)
+
+| Helheim (Prime Stage 5 Great Sword — In-Game) | All 16 Weapon Classes (Real-DAT 3D Audit) |
+|:---:|:---:|
+| ![Helheim Blade Aura](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_helheim.jpg) | ![All 16 Weapon Classes 3D](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_16_classes_3d.png) |
 
 #### In-Game Showcase (`Regal_REMA_Glows_Radiant` — All 5 Tiers)
 
