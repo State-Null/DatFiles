@@ -45,12 +45,29 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 * **Target**: All **665** glowing Relic (`147`, incl. `Aegis`), Mythic (`203`), Ergon (`21` — `Idris` & `Epeolatry`), Empyrean (`147`), and Stage 5 Prime (`147`, incl. `Duban`) DATs across all 7 races.
 * **Two Presets** *(install one at a time)*:
   * **[`Regal_REMA_Glows`](Regal_REMA_Glows/)** — **Refined & Majestic**: Dignified translucent liquid-ether silk plumes + pinpoint 4/8-point diamond starlight motes.
-  * **[`Regal_REMA_Glows_Radiant`](Regal_REMA_Glows_Radiant/)** — **Luminous & Radiant**: Fuller weave, grander plume scale, and bolder starlight flares with photographic HDR shoulder rolloff.
+  * **[`Regal_REMA_Glows_Radiant`](Regal_REMA_Glows_Radiant/)** — **Luminous & Radiant**: Fuller weave, grander plume scale, and bolder starlight flares with fog-proof zero-alpha borders and photographic HDR shoulder rolloff.
 * **5 Canonical Jewel Palettes**: Sovereign Gold (**Relic**), Celestial Sapphire (**Mythic**), Sovereign Aquamarine (**Ergon**), Imperial Crimson (**Empyrean** — zero pink washout), and Sovereign Amethyst (**Prime Stage 5**), with unique per-tier 16-byte texture tags and 100% preserved `NextHD` / `ChromaGlamour` weapon model textures.
+
+#### In-Game Showcase (`Regal_REMA_Glows_Radiant` — All 5 Tiers)
+
+| Relic (Sovereign Gold) | Mythic (Celestial Sapphire) | Ergon (Sovereign Aquamarine) | Empyrean (Imperial Crimson) | Prime Stage 5 (Sovereign Amethyst) |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Relic Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_relic.jpg) | ![Mythic Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_mythic.jpg) | ![Ergon Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_ergon.jpg) | ![Empyrean Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_empyrean.jpg) | ![Prime Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_prime.jpg) |
+
+#### In-Game Showcase (`Regal_REMA_Glows` — Refined & Majestic)
+
+| Relic (Refined) | Prime Stage 5 (Refined) |
+|:---:|:---:|
+| ![Relic Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_refined_relic.jpg) | ![Prime Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_refined_prime.jpg) |
+
+<details>
+<summary>5-Tier Texture & Sprite Comparison Sheets (Refined vs. Radiant)</summary>
 
 | Refined & Majestic (`Regal_REMA_Glows`) | Luminous & Radiant (`Regal_REMA_Glows_Radiant`) |
 |:---:|:---:|
 | ![Regal REMA Glows Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_refined.png) | ![Regal REMA Glows Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_radiant.png) |
+
+</details>
 
 ---
 

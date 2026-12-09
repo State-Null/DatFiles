@@ -2,6 +2,10 @@
 
 Bespoke **512×512 0xA1 (3TXD) DXT3** regal weapon & shield glow overhaul covering all **665** glowing Relic, Mythic, Ergon, Empyrean, and Stage 5 Prime DATs across all 7 player races.
 
+| Relic (Sovereign Gold) | Prime Stage 5 (Sovereign Amethyst) |
+|:---:|:---:|
+| ![Relic Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_refined_relic.jpg) | ![Prime Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_refined_prime.jpg) |
+
 <p align="center">
   <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_refined.png" alt="Regal REMA Glows — Refined & Majestic 5-Tier Preview" width="760" />
 </p>

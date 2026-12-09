@@ -2,6 +2,10 @@
 
 Brighter, grander **512×512 0xA1 (3TXD) DXT3** companion preset to [`Regal_REMA_Glows`](../Regal_REMA_Glows), covering all **665** glowing Relic, Mythic, Ergon, Empyrean, and Stage 5 Prime weapon & shield DATs across all 7 player races.
 
+| Relic (Gold) | Mythic (Sapphire) | Ergon (Aquamarine) | Empyrean (Crimson) | Prime (Amethyst) |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Relic Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_relic.jpg) | ![Mythic Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_mythic.jpg) | ![Ergon Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_ergon.jpg) | ![Empyrean Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_empyrean.jpg) | ![Prime Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_radiant_prime.jpg) |
+
 <p align="center">
   <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_radiant.png" alt="Regal REMA Glows — Luminous & Radiant 5-Tier Preview" width="760" />
 </p>
