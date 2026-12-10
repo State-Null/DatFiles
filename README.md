@@ -10,7 +10,7 @@ Drop any pack folder into your XIPivot directory:
 Windower4/addons/XIPivot/data/DATs/
 ├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows
 ├── Regal_REMA_Glows_Radiant/    # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
-├── Regal_REMA_Glows_Blade/      # Weapon-Mounted 3D Solid Blade Aura + 1H Stance Transfer
+├── Regal_REMA_Glows_Blade/      # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.5)
 ├── HD_WS/                       # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                      # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
 ├── HD_COMBAT/                   # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
@@ -47,14 +47,27 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 * **Three Companion Presets** *(install one at a time)*:
   * **[`Regal_REMA_Glows`](Regal_REMA_Glows/)** — **Refined & Majestic**: Dignified translucent liquid-ether silk plumes + pinpoint 4/8-point diamond starlight motes.
   * **[`Regal_REMA_Glows_Radiant`](Regal_REMA_Glows_Radiant/)** — **Luminous & Radiant**: Fuller weave, grander plume scale, and bolder starlight flares with fog-proof zero-alpha borders and photographic HDR shoulder rolloff.
-  * **[`Regal_REMA_Glows_Blade`](Regal_REMA_Glows_Blade/)** — **Weapon-Mounted 3D Solid Blade Aura**: Sculpted, edge-lit 3D liquid-fire shells conforming to every weapon class (blades, curved scythe crescents, axe/staff/polearm heads, shields, dual-fist H2H) with per-race scaling and **dynamic 1H stance transfer** (Regal Refined idle torso aura in town → ignites onto drawn blade in combat).
+  * **[`Regal_REMA_Glows_Blade`](Regal_REMA_Glows_Blade/)** *(v5.5)* — **True-Mesh Blade Aura & Universal Stance Transfer**: Extrudes every weapon's own `0x2A` 3D geometry into a translucent steel-revealing glaze with feathered sharp-edge flame skirts and drifting embers across all 16 weapon classes, paired with **universal stance transfer across all 588 melee weapons & shields** (serene dormant body shimmer when sheathed — including dual-wield color fusion → cleanly extinguishes torso glow and ignites onto the drawn weapon in combat).
 * **5 Canonical Jewel Palettes**: Sovereign Gold (**Relic**), Celestial Sapphire (**Mythic**), Sovereign Aquamarine (**Ergon**), Imperial Crimson (**Empyrean** — zero pink washout), and Sovereign Amethyst (**Prime Stage 5**), with unique per-tier 16-byte texture tags and 100% preserved `NextHD` / `ChromaGlamour` weapon model textures.
 
-#### In-Game Showcase (`Regal_REMA_Glows_Blade` — Weapon-Mounted 3D Blade Aura)
+#### In-Game Showcase (`Regal_REMA_Glows_Blade` v5.5 — True-Mesh Blade Aura & Universal Stance Transfer)
 
-| Helheim (Prime Stage 5 Great Sword — In-Game) | All 16 Weapon Classes (Real-DAT 3D Audit) |
+<p align="center">
+  <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_dual_daggers.jpg" alt="Dual-Wield Drawn Stance — Carnwenhan (Mythic Sapphire) &amp; Twashtar (Empyrean Crimson)" width="760" />
+</p>
+
+| Carnwenhan (Mythic Sapphire Close-Up) | Dual-Wield Sheathed Aura (Fire & Ice Stance Transfer) |
 |:---:|:---:|
-| ![Helheim Blade Aura](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_helheim.jpg) | ![All 16 Weapon Classes 3D](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_16_classes_3d.png) |
+| ![Carnwenhan Mythic Sapphire](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_carnwenhan.jpg) | ![Dual-Wield Sheathed Fire and Ice](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_dual_sheathed.jpg) |
+
+<details>
+<summary>Real-DAT v5.5 3D Audits — 8-Weapon Close-Up &amp; All 16 Weapon Classes</summary>
+
+| 8-Weapon High-Res Real-DAT Close-Up | All 16 Weapon Classes (Real-DAT 3D Audit) |
+|:---:|:---:|
+| ![8-Weapon Close-Up Audit](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_v5_closeup.png) | ![All 16 Weapon Classes 3D](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_16_classes_3d.png) |
+
+</details>
 
 #### In-Game Showcase (`Regal_REMA_Glows_Radiant` — All 5 Tiers)
 

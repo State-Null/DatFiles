@@ -1,33 +1,46 @@
-# Regal_REMA_Glows_Blade (Weapon-Mounted 3D Solid Blade Aura)
+# Regal_REMA_Glows_Blade (v5.5 — True-Mesh Blade Aura & Universal Stance Transfer)
 
-A bespoke **weapon-mounted 3D liquid-fire aura** companion preset to [`Regal_REMA_Glows`](../Regal_REMA_Glows) and [`Regal_REMA_Glows_Radiant`](../Regal_REMA_Glows_Radiant), covering all **665** glowing Relic (`147`, incl. `Aegis`), Mythic (`203`), Ergon (`21` — `Idris` & `Epeolatry`), Empyrean (`147`), and Stage 5 Prime (`147`, incl. `Duban`) DATs across all **7 player races** and all **16 weapon classes**.
+A bespoke **weapon-mounted true-mesh flame aura** companion preset to [`Regal_REMA_Glows`](../Regal_REMA_Glows) and [`Regal_REMA_Glows_Radiant`](../Regal_REMA_Glows_Radiant), covering all **665** glowing Relic (`147`, incl. `Aegis`), Mythic (`203`), Ergon (`21` — `Idris` & `Epeolatry`), Empyrean (`147`), and Stage 5 Prime (`147`, incl. `Duban`) DATs across all **7 player races** and all **16 weapon classes**.
 
 <p align="center">
-  <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_helheim.jpg" alt="Helheim Prime Stage 5 Great Sword — Weapon-Mounted 3D Blade Aura" width="460" />
+  <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_dual_daggers.jpg" alt="Dual-Wield Drawn Stance — Carnwenhan (Mythic Sapphire) and Twashtar (Empyrean Crimson)" width="760" />
 </p>
 
-<details>
-<summary>Real-DAT 3D Visual Audit — All 16 Weapon Classes & Per-Race Scaling</summary>
+| Carnwenhan (Mythic Sapphire — Drawn Close-Up) | Dual-Wield Sheathed Aura (Fire & Ice Stance Transfer) |
+|:---:|:---:|
+| ![Carnwenhan Mythic Sapphire](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_carnwenhan.jpg) | ![Dual-Wield Sheathed Fire and Ice](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_dual_sheathed.jpg) |
 
+<details>
+<summary>Real-DAT v5.5 3D Visual Audits — 8-Weapon Close-Up &amp; All 16 Weapon Classes</summary>
+
+### 8-Weapon Close-Up Audit (`Carnwenhan`, `Twashtar`, `Mpu Gandring`, `Helheim`, `Ragnarok`, `Verethragna`, `Apocalypse`, `Idris`)
+![8-Weapon Real-DAT Close-Up Audit](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_v5_closeup.png)
+
+### All 16 Weapon Classes &amp; Per-Race Audit
 ![All 16 Weapon Classes 3D Audit](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_16_classes_3d.png)
 
 </details>
 
-## Key Features
-* **Sculpted Per-Class 3D Aura Shells (`0x1F` + Rigid Bone-Locked `0x05`):**
-  * **Swords, Great Swords, Daggers, Katanas & Great Katanas (`blade`):** Crossguard-cleared 12-sided lenticular/diamond blade shells linearly interpolated across each weapon's real `0x2A` mesh vertices, preserving flared upper silhouettes (`Epeolatry`, `Caladbolg`) while keeping dagger blades (`Twashtar`, `Vajra`, `Mandau`, `Mpu Gandring`) razor-sleek.
-  * **Curved Scythes (`scythe` — `Apocalypse`, `Redemption`, `Liberator`, `Foenaria`):** Dedicated curved crescent shell sweeping directly along the sweeping scythe blade arc while leaving the wooden pole shaft untouched.
-  * **Axes, Great Axes, Polearms, Clubs & Staves (`head`):** Wraps the ornate metallic axe blade, spearhead/wings, lantern (`Idris`), or crystal staff head without glowing bare wooden grips.
-  * **Shields & Hand-to-Hand (`oval`):** Sheer single-sided jewel shells conforming to shield faces (`Aegis`, `Duban`, including Tarutaru's rotated shield axes) and dual-fist H2H ignition (`0x00A1` right fist + `0x00B1` left fist for `Spharai`, `Verethragna`, `Glanzfaust`, `Varga Purnikawa`).
-* **Dynamic 1H Stance Transfer (`Idle Torso Aura → Drawn Blade Ignition`):**
-  * **1H Melee Weapons (`415` DATs):** Display a subtle **Regal Refined** torso aura (`0x02B1`) while sheathed in town/Mog House (eliminating floating empty-hand blade artifacts), then smoothly transfer and **ignite directly onto the drawn blade** when engaged (`!w01`/`!w11`), flowing back to the idle aura when sheathed (`!w02`/`!w12`).
-  * **2H Back-Mounted Weapons & Shields (`173` DATs):** Always-on 3D weapon aura that rigidly tracks the weapon both strapped to your back/arm and drawn in combat.
-  * **Ranged Weapons & Instruments (`77` DATs):** Clean Regal Refined torso aura (`rwsp`/`mwsp`/`gwsp`/`ewsp`/`pwsp`) with zero texture collisions.
-* **Edge-Lit Jewel Liquid-Fire & Starlight Motes:**
-  * Single-sided outward shells (100% outward CW winding verified across all 665 DATs) with Fresnel-style vertex alpha: translucent velvet over flat blade faces so carved steel/runes shine through, burning rich saturated jewel color along the cutting edges, surrounded by 2-strip Gaussian-falloff wavy flame halo fins and blade-locked `0x0b34` diamond starlight motes.
-  * Seamless 512×512 anisotropic streaming liquid-fire DXT3 textures (`op 0x30 = -0.032f` hilt-to-tip scroll) across all 5 canonical tiers: **Relic Gold**, **Mythic Sapphire**, **Ergon Aquamarine**, **Empyrean Crimson**, and **Prime Amethyst**.
+## Key Features (v5.5)
+
+* **True `0x2A` Weapon-Mesh Extrusion + Auto-Crossguard Detection (`Part A` + `Part B`):**
+  * Extrudes every individual weapon's authentic `0x2A` 3D geometry directly rather than fitting generic primitives—conforming accurately to horn-shaped Hand-to-Hand weapons (`Verethragna`, `Spharai`), curved scythe crescents (`Apocalypse`, `Redemption`, `Liberator`, `Foenaria`), ornate axe/polearm/staff/club heads (`Idris`, `Ukonvasara`, `Hvergelmir`), shield rims (`Aegis`, `Duban`), and every sword/dagger/katana profile while leaving grips, shafts, and crossguards cleanly unlit.
+  * **Translucent Steel-Revealing Glaze (`Part A`):** 100% outward CW single-sided faces (verified across all 665 DATs) let ornate engravings and carved metal shine directly through the fire.
+  * **Manifold Feathered Flame Skirts (`Part B`):** Linearly subdivided 2-strip flame fins extruded along original manifold sharp edges (`alpha: peak → 42% → 0%`) with smooth tip tapering, proportional weapon-length reach, and zero T-junction seam artifacts.
+* **Universal Dynamic Stance Transfer (`588` Melee Weapons & Shields + `77` Ranged/Instruments):**
+  * **Sheathed / Town Idle (`!in1`/`!in3` → `auon`/`auo1` & `!w02`/`!w12`):** Keeps sheathed blades unlit on your back and hips while projecting a velvety dormant torso mist (`wsp `) paired with whisper-fine pinpoint dormant shimmer (`sh1 `, 256×256 DXT3). Dual-wielding two different REMA tiers naturally blends both colors into a fused sheathed body aura.
+  * **Drawn / Engaged (`!w01`/`!w11`):** Cleanly extinguishes the idle torso aura across scheduler channels (`0x5F` + `0x1E`) and ignites the weapon-mounted 3D flame shell + drifting blade-hugging flame embers (`pi1 `), automatically returning to the serene body shimmer on sheath (`!w02`/`!w12`).
+  * **Ranged Weapons & Instruments (`77` DATs):** Dedicated serene dormant torso mist + pinpoint shimmer (`rwsp`/`mwsp`/`gwsp`/`ewsp`/`pwsp` + `rshm`/`mshm`/`gshm`/`eshm`/`pshm`).
+* **Blade-Calibrated Floating Flame Embers (`pi1 `):**
+  * Organic floating ember clusters (replacing oversized anime star bursts) with blade-length-proportional drift velocity and lifetime so dagger embers gently trail ~6–8 cm past the tip while 2H blades carry longer ember wakes.
+* **5 Bespoke Vana'diel-Native Tier Fire Palettes & Scroll Cadences:**
+  * **Relic** — *Sovereign Gold* (molten solar amber-gold flame)
+  * **Mythic** — *Celestial Sapphire* (3-tone deep indigo → royal sapphire → astral cyan fire)
+  * **Ergon** — *Sovereign Aquamarine* (luminous sea-glass teal-cyan flame)
+  * **Empyrean** — *Imperial Crimson* (forged ember crimson-orange flame, zero pink washout)
+  * **Prime Stage 5** — *Sovereign Amethyst* (void-violet & regal amethyst flame)
 * **Per-Race Weapon Scale Calibration:** Exact `op 0x0F` racial scaling (`em=1.00`, `ef/hm=0.96`, `mt=0.92`, `hf=0.90`, `gl=1.08`, `tr=0.62`) so Tarutaru and Galka weapons match their true racial blade dimensions.
-* **Zero Texture Loss:** Inherits `77` `NextHD` and `21` `ChromaGlamour` weapon DATs verbatim.
+* **Zero Texture Loss:** Inherits `77` `NextHD` and `21` `ChromaGlamour` weapon DATs verbatim (`567` retail + `77` NextHD + `21` ChromaGlamour = `665` total).
 
 ## Installation
 
