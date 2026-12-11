@@ -13,7 +13,7 @@ Windower4/addons/XIPivot/data/DATs/
 ├── Regal_REMA_Glows_Blade/        # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.9)
 ├── Regal_Aeonic_Glows/            # [In Testing] Standalone Aeonic Auras — Celestial Eclipse Edition (16 weapons, all 7 races)
 ├── Regal_Aeonic_Glows_Skillchain/ # [In Testing] Standalone Aeonic Auras — Retail Lv.4 Skillchain DNA Edition (ROM/348/42 & 43)
-├── Permanent_Job_Auras/           # [Experimental] Continuous WAR, MNK, BLM & DRG /jobemote auras (all 8 races)
+├── Permanent_Job_Auras/           # Continuous /jobemote auras for 10 jobs: WAR, MNK, BLM, RDM, PLD, DRG, PUP, SCH, GEO & RUN (64 DATs, all 8 races)
 ├── HD_WS/                         # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                        # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
 ├── HD_COMBAT/                     # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
@@ -148,11 +148,11 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 
 ---
 
-### Permanent_Job_Auras *(Experimental — Needs Testing)*
+### Permanent_Job_Auras *(10 Continuous `/jobemote` Auras — All 8 Races)*
 
-* **Target**: **24 DATs** across all 8 player race/gender models — **WAR & MNK** (`ROM/259/{82..103}`), **BLM** dark wings (`ROM/259–261`), and **DRG** dragon wings (`ROM/259–261`).
-* **Changes**: Converts `/jobemote war`, `/jobemote mnk`, `/jobemote blm`, and `/jobemote drg` into continuous `0x73`-looping auras/wings (`lopw`, `lopm`, `lopb`, `lopd`) after playing their retail opening animation, SFX, and burst once — including cloned steady-pose crossfaded wings (`wnl1`/`wnl2`) on BLM and DRG so wings stay continuously spread without shrinking or re-flapping.
-* **Status**: Structurally verified (`0` errors across all 24 DATs), pending live in-game testing — see [`Permanent_Job_Auras/README.md`](Permanent_Job_Auras/README.md) for install notes and caveats.
+* **Target**: **64 DATs** across all 8 player race/gender models — **WAR & MNK** (`ROM/259`), **BLM** dark wings, **RDM** crimson rose aura, **PLD** holy radiance, **DRG** dragon wings, **PUP** permanent Overload, **SCH** floating lightbulb (`ROM/259–261`), and **GEO** Moogle parts & **RUN** cyan ground rune circle (`ROM/338`). Every unrequested sibling job in shared DATs (`WHM`, `THF`, `DRK`, `NIN`, `COR`, `DNC`) stays **100% byte-for-byte retail**.
+* **Changes**: Converts all 10 `/jobemote` effects into seamless `0x73`-looping auras/props (`lopw`, `lopm`, `lopb`, `lopr`, `lopp`, `lopd`, `lopq`, `lops`, `lopg`, `lopn`) after playing each emote's retail opening animation, burst, and SFX once — with cloned steady-pose crossfaded generators where needed (BLM/DRG wings, RDM/PLD halos, SCH lightbulb) so nothing shrinks, re-flaps, or re-bounces.
+* **Status**: Structurally verified (`0` errors across all 64 DATs in `ximtool.jar`); `WAR`, `MNK`, `DRG` & `BLM` live-tested, Wave 2 (`RDM`, `PLD`, `PUP`, `SCH`, `GEO`, `RUN`) ready for live testing — see [`Permanent_Job_Auras/README.md`](Permanent_Job_Auras/README.md) for install notes and per-job details.
 
 ---
 
