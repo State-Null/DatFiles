@@ -11,6 +11,7 @@ Windower4/addons/XIPivot/data/DATs/
 ├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows
 ├── Regal_REMA_Glows_Radiant/    # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
 ├── Regal_REMA_Glows_Blade/      # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.9)
+├── Permanent_Job_Auras/         # [Experimental] Continuous WAR & MNK /jobemote auras (all 8 races)
 ├── HD_WS/                       # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                      # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
 ├── HD_COMBAT/                   # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
@@ -29,6 +30,7 @@ Windower4/addons/XIPivot/data/DATs/
 Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/settings.xml`, placing `Regal_REMA_Glows` ahead of `NextHD`/`ChromaGlamour`):
 ```text
 //pivot add Regal_REMA_Glows
+//pivot add Permanent_Job_Auras
 //pivot add HD_WS
 //pivot add HD_VFX
 //pivot add HD_COMBAT
@@ -110,6 +112,14 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 | ![Regal REMA Glows Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_refined.png) | ![Regal REMA Glows Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_radiant.png) |
 
 </details>
+
+---
+
+### Permanent_Job_Auras *(Experimental — Needs Testing)*
+
+* **Target**: `ROM/259/{82, 85, 88, 91, 94, 97, 100, 103}.DAT` (all 8 player race/gender WAR & MNK job emote DATs).
+* **Changes**: Converts `/jobemote war` and `/jobemote mnk` into continuous `0x73`-looping auras (`lopw` / `lopm`) after playing their retail opening animation, SFX, and burst once, with clean cross-cancellation when switching between WAR and MNK.
+* **Status**: Structurally verified (`0` errors), pending live in-game testing — see [`Permanent_Job_Auras/README.md`](Permanent_Job_Auras/README.md) for install notes and caveats.
 
 ---
 
