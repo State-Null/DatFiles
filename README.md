@@ -8,13 +8,15 @@ Drop any pack folder into your XIPivot directory:
 
 ```text
 Windower4/addons/XIPivot/data/DATs/
-├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows
-├── Regal_REMA_Glows_Radiant/    # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
-├── Regal_REMA_Glows_Blade/      # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.9)
-├── Permanent_Job_Auras/         # [Experimental] Continuous WAR & MNK /jobemote auras (all 8 races)
-├── HD_WS/                       # 4x HD Weaponskills & Skillchains
-├── HD_VFX/                      # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
-├── HD_COMBAT/                   # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
+├── Regal_REMA_Glows/              # Refined & Majestic 512x512 REMA/Ergon/Prime glows
+├── Regal_REMA_Glows_Radiant/      # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
+├── Regal_REMA_Glows_Blade/        # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.9)
+├── Regal_Aeonic_Glows/            # [In Testing] Standalone Aeonic Auras — Celestial Eclipse Edition (16 weapons, all 7 races)
+├── Regal_Aeonic_Glows_Skillchain/ # [In Testing] Standalone Aeonic Auras — Retail Lv.4 Skillchain DNA Edition (ROM/348/42 & 43)
+├── Permanent_Job_Auras/           # [Experimental] Continuous WAR & MNK /jobemote auras (all 8 races)
+├── HD_WS/                         # 4x HD Weaponskills & Skillchains
+├── HD_VFX/                        # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
+├── HD_COMBAT/                     # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
 ├── Tronmenos/
 │   └── ROM3/3/82.DAT
 ├── GokuTrackSuit/
@@ -27,9 +29,10 @@ Windower4/addons/XIPivot/data/DATs/
         └── 372/58.DAT
 ```
 
-Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/settings.xml`, placing `Regal_REMA_Glows` ahead of `NextHD`/`ChromaGlamour`):
+Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/settings.xml`, placing glow packs ahead of `NextHD`/`ChromaGlamour`):
 ```text
-//pivot add Regal_REMA_Glows
+//pivot add Regal_REMA_Glows_Blade
+//pivot add Regal_Aeonic_Glows            # or Regal_Aeonic_Glows_Skillchain (pick one; zero overlap with REMA!)
 //pivot add Permanent_Job_Auras
 //pivot add HD_WS
 //pivot add HD_VFX
@@ -110,6 +113,36 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 | Refined & Majestic (`Regal_REMA_Glows`) | Luminous & Radiant (`Regal_REMA_Glows_Radiant`) |
 |:---:|:---:|
 | ![Regal REMA Glows Refined](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_refined.png) | ![Regal REMA Glows Radiant](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_rema_glows_radiant.png) |
+
+</details>
+
+---
+
+### Regal_Aeonic_Glows & Regal_Aeonic_Glows_Skillchain *(In Testing — Standalone Aeonic Weapon Auras)*
+
+> [!WARNING]
+> **Status: In Testing (`v1.0-beta`)**
+> Both Aeonic editions are structurally verified across all **147** Aeonic DATs (`ERRORS=0`, zero file overlap with `Regal_REMA_Glows*`, 100% `NextHD` weapon textures preserved) and are now open for live community testing! Own an Aeonic weapon? Please test either (or both!) editions and post screenshots/feedback on **[FFXIAH](https://www.ffxiah.com/forum/topic/59232/rema-glow-mods/)** or open a GitHub Issue—especially ground-ring height & shadow visibility under XIris/dgVoodoo, sheathed idle triggers, and H2H/ranged behavior across all 7 races.
+
+* **Target**: All **16** Aeonic Weapons & Shield (**147** active DATs across all 7 player races in `ROM/342–345`, including dual-wield offhands, `Srivatsa`, and ranged/instrument weapons) — completely detached from `Regal_REMA_Glows*` so you can enable or disable Aeonic auras independently in XIPivot!
+* **Lore-Canonical Level 4 Skillchain Split**:
+  * **RADIANCE (`98` DATs — Light SC):** `Godhands` (dual-hand mirror), `Aeneas`, `Lionheart`, `Chango`, `Heishi Shorinken`, `Dojikiri Yasutsuna`, `Tishtrya`, `Fail-Not`, `Fomalhaut`, `Marsyas`, `Srivatsa`.
+  * **UMBRA (`49` DATs — Dark SC):** `Sequence`, `Tri-edge`, `Anguta`, `Trishula`, `Khatvanga`.
+* **Two-Stage Stance Architecture**: Subtle whisper-light dormant enchantment while **sheathed/idle**, cutting loose when **engaged/drawn** into a full 3D true-mesh weapon aura + orbiting sparks + rotating ground effect (`h10 = 0x0171`), with **Umbra's Inverted Shadow Eclipse** (weapon casts pure bright light while a true D3D8 alpha-blended `0x0B0C` dark shadow ring swirls on the ground around an additive `0x0B14` luminous light core right where your character's shadow normally sits!).
+* **Two Companion Standalone Editions** *(install **one** Aeonic pack at a time)*:
+  * **[`Regal_Aeonic_Glows`](Regal_Aeonic_Glows/)** *(In Testing — Celestial Eclipse Edition)*: Inspired by community concepts from **Asura.Miketrout** & **Big Cherry** — opalescent pearl-diamond prismatic starlight & multicolored 4-point stars (**Radiance**), paired with pure moonlit platinum-silver blade fire & swirling obsidian shadow eclipse (**Umbra**).
+  * **[`Regal_Aeonic_Glows_Skillchain`](Regal_Aeonic_Glows_Skillchain/)** *(In Testing — Retail Lv. 4 Skillchain DNA Edition)*: Engineered directly from Square Enix's retail `ROM/348/42.DAT` & `ROM/348/43.DAT` textures — flowing diamond-white optical RGB prism aurora curtains, 45° diagonal X-star diamond glints, and rainbow lens-flare + Escha geometric ground rings (**Radiance**), paired with electric lunar-cobalt caustic webs, cerulean-rimmed white shards, twilight-violet/crimson-bruised dark shadow swirls, and a crackling caustic inverted lunar core (**Umbra**).
+
+| Celestial Eclipse (`Regal_Aeonic_Glows`) | Retail Skillchain DNA (`Regal_Aeonic_Glows_Skillchain`) |
+|:---:|:---:|
+| ![Celestial Ground Eclipse](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/aeonic_celestial_ground.png) | ![Skillchain Ground Eclipse](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/aeonic_skillchain_ground.png) |
+
+<details>
+<summary>Aeonic Procedural Texture Sheets (Celestial Eclipse vs. Retail Lv. 4 Skillchain DNA)</summary>
+
+| Celestial Eclipse Textures | Retail Lv. 4 Skillchain DNA Textures |
+|:---:|:---:|
+| ![Celestial Textures](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/aeonic_celestial_textures.png) | ![Skillchain Textures](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/aeonic_skillchain_textures.png) |
 
 </details>
 
