@@ -13,7 +13,7 @@ Windower4/addons/XIPivot/data/DATs/
 ├── Regal_REMA_Glows_Blade/        # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.9)
 ├── Regal_Aeonic_Glows/            # [In Testing] Standalone Aeonic Auras — Celestial Eclipse Edition (16 weapons, all 7 races)
 ├── Regal_Aeonic_Glows_Skillchain/ # [In Testing] Standalone Aeonic Auras — Retail Lv.4 Skillchain DNA Edition (ROM/348/42 & 43)
-├── Permanent_Job_Auras/           # [Experimental] Continuous WAR & MNK /jobemote auras (all 8 races)
+├── Permanent_Job_Auras/           # [Experimental] Continuous WAR, MNK, BLM & DRG /jobemote auras (all 8 races)
 ├── HD_WS/                         # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                        # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
 ├── HD_COMBAT/                     # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
@@ -150,9 +150,9 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 
 ### Permanent_Job_Auras *(Experimental — Needs Testing)*
 
-* **Target**: `ROM/259/{82, 85, 88, 91, 94, 97, 100, 103}.DAT` (all 8 player race/gender WAR & MNK job emote DATs).
-* **Changes**: Converts `/jobemote war` and `/jobemote mnk` into continuous `0x73`-looping auras (`lopw` / `lopm`) after playing their retail opening animation, SFX, and burst once, with clean cross-cancellation when switching between WAR and MNK.
-* **Status**: Structurally verified (`0` errors), pending live in-game testing — see [`Permanent_Job_Auras/README.md`](Permanent_Job_Auras/README.md) for install notes and caveats.
+* **Target**: **24 DATs** across all 8 player race/gender models — **WAR & MNK** (`ROM/259/{82..103}`), **BLM** dark wings (`ROM/259–261`), and **DRG** dragon wings (`ROM/259–261`).
+* **Changes**: Converts `/jobemote war`, `/jobemote mnk`, `/jobemote blm`, and `/jobemote drg` into continuous `0x73`-looping auras/wings (`lopw`, `lopm`, `lopb`, `lopd`) after playing their retail opening animation, SFX, and burst once — including cloned steady-pose crossfaded wings (`wnl1`/`wnl2`) on BLM and DRG so wings stay continuously spread without shrinking or re-flapping.
+* **Status**: Structurally verified (`0` errors across all 24 DATs), pending live in-game testing — see [`Permanent_Job_Auras/README.md`](Permanent_Job_Auras/README.md) for install notes and caveats.
 
 ---
 
