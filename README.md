@@ -10,7 +10,7 @@ Drop any pack folder into your XIPivot directory:
 Windower4/addons/XIPivot/data/DATs/
 ├── Regal_REMA_Glows/            # Refined & Majestic 512x512 REMA/Ergon/Prime glows
 ├── Regal_REMA_Glows_Radiant/    # Luminous & Radiant 512x512 REMA/Ergon/Prime glows
-├── Regal_REMA_Glows_Blade/      # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.6)
+├── Regal_REMA_Glows_Blade/      # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.7)
 ├── HD_WS/                       # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                      # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
 ├── HD_COMBAT/                   # 4x HD Hit Sparks, Casting Rings, Status Auras & Monster TP Moves
@@ -47,10 +47,10 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 * **Three Companion Presets** *(install one at a time)*:
   * **[`Regal_REMA_Glows`](Regal_REMA_Glows/)** — **Refined & Majestic**: Dignified translucent liquid-ether silk plumes + pinpoint 4/8-point diamond starlight motes.
   * **[`Regal_REMA_Glows_Radiant`](Regal_REMA_Glows_Radiant/)** — **Luminous & Radiant**: Fuller weave, grander plume scale, and bolder starlight flares with fog-proof zero-alpha borders and photographic HDR shoulder rolloff.
-  * **[`Regal_REMA_Glows_Blade`](Regal_REMA_Glows_Blade/)** *(v5.6)* — **True-Mesh Blade Aura & Universal Stance Transfer**: Extrudes every weapon's own `0x2A` 3D geometry into a translucent steel-revealing glaze with feathered sharp-edge flame skirts, curved-spine-tracking embers, and **universal stance transfer across all 588 melee weapons & shields** (serene dormant body shimmer when sheathed — including dual-wield color fusion → cleanly extinguishes torso glow and ignites onto the drawn weapon in combat).
+  * **[`Regal_REMA_Glows_Blade`](Regal_REMA_Glows_Blade/)** *(v5.7)* — **True-Mesh Blade Aura & Universal Stance Transfer**: Extrudes every weapon's own `0x2A` 3D geometry into a translucent steel-revealing glaze with feathered sharp-edge flame skirts, curved-spine-tracking embers, automatic all-7-race skeletal scale inheritance, and **universal stance transfer across all 588 melee weapons & shields** (serene dormant body shimmer when sheathed — including dual-wield color fusion → cleanly extinguishes torso glow and ignites onto the drawn weapon in combat).
 * **5 Canonical Jewel Palettes**: Sovereign Gold (**Relic**), Celestial Sapphire (**Mythic**), Sovereign Aquamarine (**Ergon**), Imperial Crimson (**Empyrean** — zero pink washout), and Sovereign Amethyst (**Prime Stage 5**), with unique per-tier 16-byte texture tags and 100% preserved `NextHD` / `ChromaGlamour` weapon model textures.
 
-#### In-Game Showcase (`Regal_REMA_Glows_Blade` v5.6 — True-Mesh Blade Aura & Universal Stance Transfer)
+#### In-Game Showcase (`Regal_REMA_Glows_Blade` v5.7 — True-Mesh Blade Aura & Universal Stance Transfer)
 
 <p align="center">
   <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_dual_daggers.jpg" alt="Dual-Wield Drawn Stance — Carnwenhan (Mythic Sapphire) &amp; Twashtar (Empyrean Crimson)" width="760" />
@@ -62,7 +62,11 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 
 > [!TIP]
 > **Have REMAs, Ergons, or Stage 5 Primes? Help Us Test All 665 DATs!**
-> With 665 race/weapon combinations across 16 weapon classes and 7 player races, live in-game screenshots are the fastest way to catch subtle racial skeleton quirks! For example, the pre-v5.6 shot below shows **Almace** (right) fitting dead-flush while **Tizona** (left) caught an Elvaan Male `0x0379` mainhand scale quirk *(just calibrated in v5.6 along with curved-spine ember tracking)*. If you own a REMA on any race—especially curved blades, H2H, scythes, shields, Tarutaru, Mithra, or Galka—**please open an Issue with a screenshot** of anything that looks slightly off (or looks awesome!).
+> With 665 race/weapon combinations across 16 weapon classes and 7 player races, live in-game screenshots are the fastest way to catch subtle racial skeleton quirks! Community tests already solved two major engine quirks in **v5.7**:
+> - **All-7-Race Native Scale Fix** *(shout-out to **Asura.Miketrout** on FFXIAH for Excalibur, Idris & Burtgang Tarutaru captures!)*: Confirmed `h12=0x0000` weapon-bone emitters automatically inherit each race's skeleton scale—removing the redundant per-race shrink that caused Tarutaru glows to stop at ~62% of the blade (and fixing Hume/Mithra/Galka scaling across the board).
+> - **Elvaan Male 1H Mainhand (`0x0379`) & Single-Edged Curved Blades (`Tizona`, Katanas)**: Calibrated Elvaan Male 1H mainhand to exact `1 / 1.15` (`0.0870`), fixed backward-facing curved tip skirts, and balanced single-edge razor cutting edges against paired flat spines.
+>
+> If you own a REMA on any race—especially H2H, scythes, shields, Tarutaru, Mithra, or Galka—**please open an Issue (or post on [FFXIAH](https://www.ffxiah.com/forum/topic/59232/rema-glow-mods/)) with a screenshot** of anything that looks off or awesome!
 
 <p align="center">
   <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_tizona_almace_wip.jpg" alt="Live REMA Testing — Almace (Empyrean Crimson) and Tizona (Mythic Sapphire, pre-v5.6 calibration)" width="760" />

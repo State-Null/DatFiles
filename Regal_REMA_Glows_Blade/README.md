@@ -1,4 +1,4 @@
-# Regal_REMA_Glows_Blade (v5.6 — True-Mesh Blade Aura & Universal Stance Transfer)
+# Regal_REMA_Glows_Blade (v5.7 — True-Mesh Blade Aura & Universal Stance Transfer)
 
 A bespoke **weapon-mounted true-mesh flame aura** companion preset to [`Regal_REMA_Glows`](../Regal_REMA_Glows) and [`Regal_REMA_Glows_Radiant`](../Regal_REMA_Glows_Radiant), covering all **665** glowing Relic (`147`, incl. `Aegis`), Mythic (`203`), Ergon (`21` — `Idris` & `Epeolatry`), Empyrean (`147`), and Stage 5 Prime (`147`, incl. `Duban`) DATs across all **7 player races** and all **16 weapon classes**.
 
@@ -12,7 +12,11 @@ A bespoke **weapon-mounted true-mesh flame aura** companion preset to [`Regal_RE
 
 > [!TIP]
 > **Own a REMA, Ergon, or Stage 5 Prime? Help Us Test All 665 DATs!**
-> Because FFXI's per-race skeletons and weapon bones have subtle quirks across 7 races × 16 weapon classes, live screenshots from players are hugely valuable! In the pre-v5.6 test capture below, **Almace** (right) aligned dead-flush right out of the box while **Tizona** (left) revealed an Elvaan Male `0x0379` mainhand scale quirk—which we immediately calibrated in **v5.6** alongside curved-blade spine tracking for embers. If you spot any weapon/race combo that sits slightly off (or want to share a cool shot of your weapon), **please open an Issue** with your race, weapon name, hand slot (main/off), and a screenshot!
+> Because FFXI's per-race skeletons and weapon bones have subtle quirks across 7 races × 16 weapon classes, live screenshots from players are hugely valuable! Community testing already paid off massively in **v5.7**:
+> - **Tarutaru & All-7-Race Scale Fix** *(huge thanks to **Asura.Miketrout** on FFXIAH for live Tarutaru Excalibur, Idris, and Burtgang captures!)*: Proved FFXI's `h12=0x0000` weapon-bone emitters natively inherit each race's skeletal weapon scale (matching retail `ROM/352/30..36.DAT`), eliminating the double-scaling bug that stopped Tarutaru glows at ~62% and calibrating Hume, Elvaan Female, Mithra, and Galka to native `1.00×`.
+> - **Elvaan Male `0x0379` & Curved Single-Edge Blade Fix (`Tizona`, Scimitars, Katanas)**: Calibrated Elvaan Male's unique `jref[44]=b52` (`1.15`) mainhand quirk to exact `1 / 1.15` (`0.0870`), fixed curved tip-skirt inversion using true per-triangle interior centroids, and balanced razor single-edge cutting edges against paired flat spines.
+>
+> If you spot any weapon/race combo that sits slightly off (or want to share a cool shot of your weapon), **please open an Issue** with your race, weapon name, hand slot (main/off), and a screenshot!
 
 <p align="center">
   <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/regal_blade_tizona_almace_wip.jpg" alt="Live REMA Testing — Almace (Empyrean Crimson) and Tizona (Mythic Sapphire, pre-v5.6 calibration)" width="760" />
@@ -29,12 +33,12 @@ A bespoke **weapon-mounted true-mesh flame aura** companion preset to [`Regal_RE
 
 </details>
 
-## Key Features (v5.6)
+## Key Features (v5.7)
 
 * **True `0x2A` Weapon-Mesh Extrusion + Auto-Crossguard Detection (`Part A` + `Part B`):**
   * Extrudes every individual weapon's authentic `0x2A` 3D geometry directly rather than fitting generic primitives—conforming accurately to horn-shaped Hand-to-Hand weapons (`Verethragna`, `Spharai`), curved scythe crescents (`Apocalypse`, `Redemption`, `Liberator`, `Foenaria`), ornate axe/polearm/staff/club heads (`Idris`, `Ukonvasara`, `Hvergelmir`), shield rims (`Aegis`, `Duban`), and every sword/dagger/katana profile while leaving grips, shafts, and crossguards cleanly unlit.
   * **Translucent Steel-Revealing Glaze (`Part A`):** 100% outward CW single-sided faces (verified across all 665 DATs) let ornate engravings and carved metal shine directly through the fire.
-  * **Manifold Feathered Flame Skirts (`Part B`):** Linearly subdivided 2-strip flame fins extruded along original manifold sharp edges (`alpha: peak → 42% → 0%`) with smooth tip tapering, proportional weapon-length reach, and zero T-junction seam artifacts.
+  * **Manifold Feathered Flame Skirts (`Part B`) & Balanced Single-Edge Blades:** Linearly subdivided 2-strip flame fins extruded along original manifold sharp edges (`alpha: peak → 42% → 0%`) using true per-triangle interior centroids so sharp curved scimitar/katana tips always flare forward cleanly, with balanced edge illumination on single-edged cutting blades (`Tizona`, katanas) as well as double-edged blades (`Excalibur`, `Burtgang`, `Almace`).
 * **Universal Dynamic Stance Transfer (`588` Melee Weapons & Shields + `77` Ranged/Instruments):**
   * **Sheathed / Town Idle (`!in1`/`!in3` → `auon`/`auo1` & `!w02`/`!w12`):** Keeps sheathed blades unlit on your back and hips while projecting a velvety dormant torso mist (`wsp `) paired with whisper-fine pinpoint dormant shimmer (`sh1 `, 256×256 DXT3). Dual-wielding two different REMA tiers naturally blends both colors into a fused sheathed body aura.
   * **Drawn / Engaged (`!w01`/`!w11`):** Cleanly extinguishes the idle torso aura across scheduler channels (`0x5F` + `0x1E`) and ignites the weapon-mounted 3D flame shell + drifting blade-hugging flame embers (`pi1 `), automatically returning to the serene body shimmer on sheath (`!w02`/`!w12`).
@@ -48,7 +52,7 @@ A bespoke **weapon-mounted true-mesh flame aura** companion preset to [`Regal_RE
   * **Ergon** — *Sovereign Aquamarine* (luminous sea-glass teal-cyan flame)
   * **Empyrean** — *Imperial Crimson* (forged ember crimson-orange flame, zero pink washout)
   * **Prime Stage 5** — *Sovereign Amethyst* (void-violet & regal amethyst flame)
-* **Per-Race & Per-Hand Skeletal Scale Calibration:** Exact `op 0x0F` racial scaling (`em=1.00`, `ef/hm=0.96`, `mt=0.92`, `hf=0.90`, `gl=1.08`, `tr=0.62`) plus **Elvaan Male 1H Mainhand (`0x0379`) `0.805×` skeletal compensation** (matching retail Square Enix `ROM/266/76` vs `83` calibration so Elvaan Male mainhand swords, daggers, axes, and clubs hug their steel blades flush without overshooting).
+* **Native All-7-Race Skeletal Scale Inheritance + Elvaan Male `0x0379` Fix:** Uses native `1.00×` (`op 0x0F = 0.1000`, matching retail `ROM/352/30..36.DAT`) across all 7 races (`HumeM`, `HumeF`, `ElvaanM`, `ElvaanF`, `Tarutaru`, `Mithra`, `Galka`) so FFXI's weapon-bone matrix scales every race's aura 1:1 automatically—with surgical `1 / 1.15` (`0.0870`) compensation strictly on Elvaan Male 1H Mainhand (`0x0379`, non-GKT) for Elvaan Male's unique `jref[44] = bone 52 (1.15)` animation scale.
 * **Zero Texture Loss:** Inherits `77` `NextHD` and `21` `ChromaGlamour` weapon DATs verbatim (`567` retail + `77` NextHD + `21` ChromaGlamour = `665` total).
 
 ## Installation
