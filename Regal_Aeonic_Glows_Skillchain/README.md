@@ -23,8 +23,8 @@ A standalone, independently toggleable **[XIPivot](https://github.com/Darkdoom/X
 
 ## Stance Behavior
 
-* **Sheathed / Idle (`init` / `!w00` / `!w02`):** Subtle dormant enchantment echoing each skillchain's palette (diamond-cyan aurora silk for Radiance; lunar-indigo caustic whisper for Umbra).
-* **Engaged / Drawn (`!w01` / `!w11`, incl. mid-combat swaps & blinks):** Full release — extinguishes the dormant idle shimmer and ignites the 3D true-mesh weapon aura, skillchain sparks, and rotating ground eclipse/refraction halo (`h10 = 0x0171`).
+* **Sheathed / Idle (`init` / `!w00` / `!w02`):** Subtle dormant enchantment echoing each skillchain's palette (diamond-cyan aurora silk for Radiance; lunar-indigo caustic whisper for Umbra), with native FFXI `UPD op 0x48` First-Person culling so body mist & sparkles vanish cleanly when pressing `V`.
+* **Engaged / Drawn (`!w01` / `!w11`, incl. mid-combat swaps & blinks):** Full release — extinguishes the dormant idle shimmer and ignites the 3D true-mesh weapon aura, skillchain sparks, and rotating ground eclipse/refraction halo (`h10 = 0x0171`), with First-Person culling also applied to Umbra's dark body mist (`dk00`).
 * **Ranged & Instrument (`Fail-Not`, `Fomalhaut`, `Marsyas`):** Subtle dormant shimmer on equip (`init`) + crisp diagonal X-star Radiance bursts on aim/draw/fire/sing (`lgin` / `kalg`).
 * **Clean Unequip (`kill`):** Immediately cancels all loops and ground/body/weapon emitters on unequip.
 

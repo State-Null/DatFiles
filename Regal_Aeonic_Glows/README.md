@@ -25,8 +25,8 @@ Inspired by community design concepts from **Asura.Miketrout** (*Radiance: Prism
 
 ## Stance Behavior
 
-* **Sheathed / Idle (`init` / `!w00` / `!w02`):** Projects a **subtle, whisper-light dormant enchantment** resonating gently around the wielder.
-* **Engaged / Drawn (`!w01` / `!w11`, incl. mid-combat swaps & blinks):** Cuts loose — cleanly extinguishes the subtle idle shimmer and unleashes the full 3D weapon-mounted true-mesh aura, orbiting prismatic/silver sparks, and rotating ground eclipse/starlight halo (`h10 = 0x0171`).
+* **Sheathed / Idle (`init` / `!w00` / `!w02`):** Projects a **subtle, whisper-light dormant enchantment** resonating gently around the wielder (with native FFXI `UPD op 0x48` First-Person culling so body mist & sparkles vanish cleanly when pressing `V`).
+* **Engaged / Drawn (`!w01` / `!w11`, incl. mid-combat swaps & blinks):** Cuts loose — cleanly extinguishes the subtle idle shimmer and unleashes the full 3D weapon-mounted true-mesh aura, orbiting prismatic/silver sparks, and rotating ground eclipse/starlight halo (`h10 = 0x0171`), with First-Person culling also applied to Umbra's dark body mist (`dk00`).
 * **Ranged & Instrument (`Fail-Not`, `Fomalhaut`, `Marsyas`):** Subtle dormant prismatic shimmer while equipped (`init`) + bright prismatic starlight bursts on aim/draw/fire/sing (`lgin` / `kalg`).
 * **Clean Unequip (`kill`):** Immediately cleans up all loops and ground/body/weapon emitters on unequip.
 
