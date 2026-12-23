@@ -13,6 +13,7 @@ Windower4/addons/XIPivot/data/DATs/
 ├── Regal_REMA_Glows_Blade/        # True-Mesh Blade Flame Aura + Universal Stance Transfer (v5.9)
 ├── Regal_Aeonic_Glows/            # Standalone Aeonic Auras — Unified Rainbow Radiance + Subtle Darkness Umbra (16 weapons, all 7 races)
 ├── Regal_Aeonic_Glows_Skillchain/ # [Legacy Variant] Standalone Aeonic Auras — Retail Lv.4 Skillchain DNA Edition (ROM/348/42 & 43)
+├── Regal_Ambuscade_Glows/         # v4 Living Weapon HD Remaster — 13 Stage 5 Ambuscade & 4 Unique Pulse Weapons (175 DATs, all 7 races)
 ├── Permanent_Job_Auras/           # Continuous /jobemote auras for 10 jobs: WAR, MNK, BLM, RDM, PLD, DRG, PUP, SCH, GEO & RUN (64 DATs, all 8 races)
 ├── HD_WS/                         # 4x HD Weaponskills & Skillchains
 ├── HD_VFX/                        # 4x HD Spells, Job Abilities, Avatars & Remaining WSs
@@ -33,6 +34,7 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 ```text
 //pivot add Regal_REMA_Glows_Blade
 //pivot add Regal_Aeonic_Glows            # or Regal_Aeonic_Glows_Skillchain (pick one; zero overlap with REMA!)
+//pivot add Regal_Ambuscade_Glows         # zero overlap with REMA or Aeonic!
 //pivot add Permanent_Job_Auras
 //pivot add HD_WS
 //pivot add HD_VFX
@@ -141,6 +143,23 @@ Enable in XIPivot via in-game Windower console (or list in `addons/XIPivot/data/
 | Unified Edition Textures (`Regal_Aeonic_Glows`) | Skillchain DNA Textures (`Regal_Aeonic_Glows_Skillchain`) |
 |:---:|:---:|
 | ![Unified Textures](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/aeonic_celestial_textures.png) | ![Skillchain Textures](https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/aeonic_skillchain_textures.png) |
+
+</details>
+
+---
+
+### Regal_Ambuscade_Glows *(v4 — Living Weapon HD Remaster for Ambuscade & Unique Pulse Weapons)*
+
+* **Target**: All **13 Stage 5 (Pulse) Ambuscade Weapons** (`126` DATs: `Karambit`, `Tauret`, `Naegling`, `Nandaka`, `Dolichenus`, `Lycurgos`, `Shining One`, `Drepanum`, `Gokotai`, `Hachimonji`, `Maxentius`, `Xoanon`, `Ullr`) plus **4 unique Classic Pulse Weapons** with no Ambuscade counterpart (`49` DATs: `Sagasinger`, `Asteria`, `Gusterion`, `Tenkomaru`) = **175 DATs** across all 7 player races (Main + Sub + Range; zero file overlap with `Regal_REMA_Glows*` or `Regal_Aeonic_Glows*`).
+* **Pure HD Retail Remaster (Zero Generic Blade Shells, Zero Sheathed Glows, Zero XIris Floodlights):** Keeps 100% bare forged steel and each weapon's authentic retail VFX charm (`init = op 0x9A` so weapons stay completely dark while sheathed, authentic retail VFX subdirs preserved), upgrading all 38 sprites to silky retail-calibrated `256×256` / `512×128` / `512×256` / `512×512` DXT3 textures (fixing retail bugs like Naegling's X-axis Ferris-wheel sparks, Dolichenus's `oy01` stop typo, and Ullr's dangling `lgin -> lop1`, while inheriting `ChromaGlamour` on Ullr).
+* **Full 3-Stage Living Combat Lifecycle (Main & Offhand):** Drawn Idle (`!w01`/`!w11`, adding sparse organic twinkles every `~3–4.7s` on `Maxentius`, `Gusterion`, and `Tenkomaru`) + Swing Flares (`skaz -> !wsr` / `skal -> !wsl`) + Melee Contact Impact Bursts (`ef h -> !whr` / `efhl -> !whl` alongside `hit1`, plus `eflg -> kira` on `Ullr` shot release) — see [`Regal_Ambuscade_Glows/README.md`](Regal_Ambuscade_Glows/README.md) for the full weapon breakdown.
+
+<details>
+<summary>Ambuscade &amp; Unique Pulse HD Texture Gallery (38 Retail-Calibrated DXT3 Sprites)</summary>
+
+<p align="center">
+  <img src="https://github.com/State-Null/DatFiles/raw/main/.github/screenshots/ambuscade_pulse_hd_textures.png" alt="Regal_Ambuscade_Glows v4 HD Texture Gallery" width="760" />
+</p>
 
 </details>
 
